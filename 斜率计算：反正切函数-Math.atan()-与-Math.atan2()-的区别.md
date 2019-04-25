@@ -90,4 +90,4 @@ trace(x)  //输出角度值 45
 参考资料:
 [JavaScript atan() 方法](http://www.w3school.com.cn/jsref/jsref_atan.asp)
 [JavaScript atan2() 方法](http://www.w3school.com.cn/jsref/jsref_atan2.asp)
-[角度与弧度的转换](http://blog.pfan123.com/2016/10/24/角度与弧度的转换/)http://www.w3school.com.cn/jsref/jsref_atan2.asp)
+[角度与弧度的转换](http://blog.pfan123.com/2016/10/24/角度与弧度的转换/)
