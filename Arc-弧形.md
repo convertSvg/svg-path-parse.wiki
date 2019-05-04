@@ -81,3 +81,11 @@ cairo_set_source_rgb(cr, 0, 0, 0);
 cairo_set_line_width(cr, 20.0);
 cairo_stroke(cr);
 ```
+
+深入阅读：
+
+[Paths](<https://developer.mozilla.org/zh-CN/docs/Web/SVG/Tutorial/Paths>)
+
+[SVG 1.1](https://www.w3.org/TR/SVG/painting.html#Introduction)
+
+[cairo-drawing](https://www.cairographics.org/manual/cairo-drawing.html)
