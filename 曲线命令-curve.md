@@ -94,3 +94,4 @@ the Y coordinate of the end of the curve
 
 [SVG 1.1](https://www.w3.org/TR/SVG/painting.html#Introduction)
 
+[cairo-drawing](https://www.cairographics.org/manual/cairo-drawing.html)
