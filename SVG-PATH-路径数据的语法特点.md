@@ -1,3 +1,5 @@
+[path commands](//misc.aotu.io/pfan123/svgpath/svgpath2.png)
+
 ## SVG PATH 路径数据的语法特点
 
 - 路径数据语法是前缀表示法（命令后跟参数），数据分割唯一允许的小数点是Unicode U + 0046 FULL STOP（“.”）字符
