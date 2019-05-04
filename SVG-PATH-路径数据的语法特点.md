@@ -1,4 +1,4 @@
-![path commands](//misc.aotu.io/pfan123/svgpath/svgpath2.png)
+![path commands](https://misc.aotu.io/pfan123/svgpath/svgpath2.png)
 
 ## SVG PATH 路径数据的语法特点
 
